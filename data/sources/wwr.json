@@ -1,5 +1,46 @@
 [
   {
+    "id": "wwr:okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "platform": "wwr",
+    "external_id": "okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "title": "Head of Tax Information Reporting",
+    "company": "OKX",
+    "description": "Headquarters: Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me , Do the Right Thing , and Get Things Done . These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. About the Opportunity OKX is hiring a Head of Tax Information Reporting to build and run our global tax information reporting function. The function covers the OECD Crypto-Asset Reporting Framework (CARF), the EU's DAC8 directive, the amended Common Reporting Standard (CRS 2.0), FATCA, and US Form 1099-DA across multiple reporting entities and a large global user base, with annual reporting across the EU, Brazil, and other CARF jurisdictions. Most of the work is data: getting the right user, transaction, and balance data out of our platform, reconciling it, and turning it into accurate filings. You will own the relationship with our reporting vendor, the data specification that feeds it, and the quality checks that decide whether a file goes out. You will run a central function that owns policy, data, vendor, QA, and submission for every entity in scope. Each reporting entity names an accountable signatory. Local compliance and entity leads are consulted on local requirements and support registration where the law requires a local filer. You will work closely with Product, Data Engineering, Finance Operations, Group Tax, Legal, Data Privacy, and the local entity leads. Location: remote available, with a strong preference for the US or EU. Some travel to OKX offices. What You'll Be Doing Own the end-to-end CARF, DAC8, CRS 2.0, FATCA, and 1099-DA reporting cycle for every OKX entity in scope: population definition, self-certification coverage, data extraction and reconciliation, file production, QA, filing, corrections, and tax authority queries. Define and own the data specification that feeds the tax platform vendor: which users, which transactions, which balances, how they are aggregated by user and jurisdiction, and how they reconcile to the ledger. Work with Product and Data Engineering to build and test the pipeline. Build and run the QA framework. Reconcile every file to source, validate it against the OECD XML schema and local variants, sample-test self-certification reasonableness checks, and run cross-entity consistency checks for users who hold accounts with more than one OKX entity. Nothing files without your release. Manage the tax platform vendor: contract scope, delivery calendar, test cycles, output validation, issue resolution, and the annual renewal decision. Set the group reporting policy and interpret the regimes for OKX: reportable crypto-assets, transfers to unhosted wallets, staking and reward income, retail payment thresholds, residency tie-breakers, and TIN rules, exercising independent technical judgment, supported by Legal and external tax advisers. Own the global tax self-certification design in onboarding, including validation rules, refresh triggers, and the backlog remediation program for existing users, working with Compliance and Product. Define the process for restricting undocumented accounts under DAC8 and CARF, including reason codes and customer communications, with restrictions applied automatically in Product and monitored by the central team. Maintain the entity-by-entity readiness tracker covering domestic enactment, registration, self-certification coverage, and deadlines. Report weekly to the CCO and monthly to the CARF steering committee. Hands-on leader. Build a small, senior team, scaled through the reporting vendor and outside advisers. Coordinate with and train local compliance and entity leads. Support independent testing by Compliance Monitoring, Risk, and Internal Audit, and support tax authority examinations with complete, reproducible records. What We Look For In You 7+ years in tax information reporting, tax operations, or regulatory data reporting at a global exchange, broker, bank, fintech, or digital asset platform, including at least 3 years leading a team. Hands-on experience in a global, distributed digital asset business: you have worked with exchange or wallet transaction data, multiple legal entities, and users spread across many jurisdictions. This is required. Strong data skills. You can write SQL, define data specifications for engineers, reconcile large transaction datasets to a ledger, and find the gap when the numbers do not tie. You have built or run data quality controls on reporting output. Working knowledge of CARF, DAC8, CRS, and FATCA, including due diligence rules, self-certification requirements, reportable transaction categories, and the XML schemas used for exchange. Direct CARF or DAC8 implementation experience is strongly preferred given live DAC8 obligations and upcoming CARF reporting. Experience managing a tax reporting vendor or reporting platform, including scoping, testing, and holding the vendor to a delivery calendar. the tax platform vendor experience is a plus. Experience building a function from a small base: writing the policy, designing the controls, hiring the team, and running the first cycle. Ability to explain data and tax issues plainly to executives, engineers, and local compliance officers, and to run a steering committee. Judgment on when to escalate, comfort working across US, EU, and Asia time zones, and a record of meeting hard filing deadlines. Nice to Haves Experience with US Form 1099-DA or 1099-B production, backup withholding, or Qualified Intermediary reporting. Experience with the DAC8 60-day account restriction process or equivalent undocumented account remediation at scale. Familiarity with GDPR requirements for sharing customer data with tax authorities, including data protection impact assessments. Python or similar scripting for data validation, and experience with data warehouse tools such as Databricks. Experience working inside a Three Lines Model, including supporting second-line monitoring and Internal Audit. A CPA, chartered tax adviser, or equivalent; or a degree in data science, computer science, or accounting. Perks &amp; Benefits Competitive total compensation package L&amp;D programs and Education subsidy for employees' growth and development Various team building programs and company events Comprehensive healthcare schemes for employees and dependants More that we love to tell you along the process! OKX Statement: OKX is committed to equal employment opportunities regardless of race, color, genetic information, creed, religion, sex, sexual orientation, gender identity, lawful alien status, national origin, age, marital status, and non-job related physical or mental disability, or protected veteran status. Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Notice: All official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website. Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to&nbsp; OKX 's Candidate Privacy Notice . To apply: https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
+    "url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_type": null,
+    "contract_type": "full-time",
+    "experience_level": "lead",
+    "location": "Remote",
+    "remote_type": "remote",
+    "timezone": null,
+    "tech_stack": [
+      "python",
+      "databricks"
+    ],
+    "tags": [
+      "programming",
+      "Front-End Programming"
+    ],
+    "posted_at": "2026-11-27T18:31:59.000Z",
+    "fetched_at": "2026-12-26T03:27:39.902Z",
+    "raw": {
+      "media:content": {
+        "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7080/logo.gif",
+        "@_type": "image/png"
+      },
+      "title": "OKX: Head of Tax Information Reporting",
+      "region": "Anywhere in the World",
+      "category": "Front-End Programming",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7080/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Remote Roles - EMEA\n</p>\n\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">\n<div>\n<h2 class=\"heading-2 ace-line old-record-id-ARMWdtKDIowwlyxaSOuuzEqssIf\"><strong>Who We Are</strong></h2>\n</div>\n</div>\n<div class=\"ace-line ace-line old-record-id-Cfb8dvi9voxFkWxhNcmuJX50sZb\">\n<div>\n<div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.</div>\n<div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.</div>\n<div class=\"ace-line ace-line old-record-id-doxusxfrenHjJKtgnorBrzgGFPb\">Across our multiple offices globally, we are united by our core principles: <em>We Before Me</em>, <em>Do the Right Thing</em>, and <em>Get Things Done</em>. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er.<br><br>\n<div>\n<h2 class=\"heading-2 ace-line old-record-id-doxlg72xXISgYH4Z3oGA9i1sS4f\">About the Opportunity</h2>\n<div class=\"ace-line ace-line old-record-id-doxlgfW7pnCDBtoLNcd0JnIvkVm\">OKX is hiring a Head of Tax Information Reporting to build and run our global tax information reporting function. The function covers the OECD Crypto-Asset Reporting Framework (CARF), the EU's DAC8 directive, the amended Common Reporting Standard (CRS 2.0), FATCA, and US Form 1099-DA across multiple reporting entities and a large global user base, with annual reporting across the EU, Brazil, and other CARF jurisdictions.</div>\n<div class=\"ace-line ace-line old-record-id-doxlgePOoY56VyAfQTOwTsNk9Km\">Most of the work is data: getting the right user, transaction, and balance data out of our platform, reconciling it, and turning it into accurate filings. You will own the relationship with our reporting vendor, the data specification that feeds it, and the quality checks that decide whether a file goes out.</div>\n<div class=\"ace-line ace-line old-record-id-doxlg7zV0zeFacvHqo93TdcERKb\">You will run a central function that owns policy, data, vendor, QA, and submission for every entity in scope. Each reporting entity names an accountable signatory. Local compliance and entity leads are consulted on local requirements and support registration where the law requires a local filer. You will work closely with Product, Data Engineering, Finance Operations, Group Tax, Legal, Data Privacy, and the local entity leads.</div>\n<div class=\"ace-line ace-line old-record-id-doxlg0KkEzsEhg04jcJR9X6wO0f\">Location: remote available, with a strong preference for the US or EU. Some travel to OKX offices.<br><br>\n<div>\n<h2 class=\"heading-2 ace-line old-record-id-doxlgd5RyEyhSVJwMkquLJkODSe\">What You'll Be Doing</h2>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-doxlg3zYVIlOuHXlMcv0dhTAAce\">\n<div>Own the end-to-end CARF, DAC8, CRS 2.0, FATCA, and 1099-DA reporting cycle for every OKX entity in scope: population definition, self-certification coverage, data extraction and reconciliation, file production, QA, filing, corrections, and tax authority queries.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgaRaYPdlHTcby2KucFZRNsh\">\n<div>Define and own the data specification that feeds the tax platform vendor: which users, which transactions, which balances, how they are aggregated by user and jurisdiction, and how they reconcile to the ledger. Work with Product and Data Engineering to build and test the pipeline.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlg326QYRWdVrQWCSV0EJIn9e\">\n<div>Build and run the QA framework. Reconcile every file to source, validate it against the OECD XML schema and local variants, sample-test self-certification reasonableness checks, and run cross-entity consistency checks for users who hold accounts with more than one OKX entity. Nothing files without your release.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgQFTpSsLb7ZD3WIhFRr0z4d\">\n<div>Manage the tax platform vendor: contract scope, delivery calendar, test cycles, output validation, issue resolution, and the annual renewal decision.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgV6UqE65DKZIm0nJJ227rFc\">\n<div>Set the group reporting policy and interpret the regimes for OKX: reportable crypto-assets, transfers to unhosted wallets, staking and reward income, retail payment thresholds, residency tie-breakers, and TIN rules, exercising independent technical judgment, supported by Legal and external tax advisers.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgg2qmQlzIjHJQesr5VphyFb\">\n<div>Own the global tax self-certification design in onboarding, including validation rules, refresh triggers, and the backlog remediation program for existing users, working with Compliance and Product.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgws3jW89FaVqkv2uYtgBled\">\n<div>Define the process for restricting undocumented accounts under DAC8 and CARF, including reason codes and customer communications, with restrictions applied automatically in Product and monitored by the central team.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlg7HwarHCnJ9PS136yjYhbOb\">\n<div>Maintain the entity-by-entity readiness tracker covering domestic enactment, registration, self-certification coverage, and deadlines. Report weekly to the CCO and monthly to the CARF steering committee.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgPJTTIjjQitXI4kUochyskd\">\n<div>Hands-on leader. Build a small, senior team, scaled through the reporting vendor and outside advisers. Coordinate with and train local compliance and entity leads.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgH5VV7jl0dxniPmB94aVWle\">\n<div>Support independent testing by Compliance Monitoring, Risk, and Internal Audit, and support tax authority examinations with complete, reproducible records.<br><br><br></div>\n</li>\n</ul>\n<div>\n<h2 class=\"heading-2 ace-line old-record-id-doxlgfKAMc1fFsCuY2DCVSMPjYd\">What We Look For In You</h2>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-doxlgJaedwvggw47aARo99DRN5b\">\n<div>7+ years in tax information reporting, tax operations, or regulatory data reporting at a global exchange, broker, bank, fintech, or digital asset platform, including at least 3 years leading a team.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgGNUcVpXnl8nI2QjLg876Nd\">\n<div>Hands-on experience in a global, distributed digital asset business: you have worked with exchange or wallet transaction data, multiple legal entities, and users spread across many jurisdictions. This is required.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgYfADkvoBfOE2V28ZrOkAhg\">\n<div>Strong data skills. You can write SQL, define data specifications for engineers, reconcile large transaction datasets to a ledger, and find the gap when the numbers do not tie. You have built or run data quality controls on reporting output.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgVySoGcd3zQlcQpPaDkTMrh\">\n<div>Working knowledge of CARF, DAC8, CRS, and FATCA, including due diligence rules, self-certification requirements, reportable transaction categories, and the XML schemas used for exchange. Direct CARF or DAC8 implementation experience is strongly preferred given live DAC8 obligations and upcoming CARF reporting.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgeUsuBW1xcD18NTcktjZpIf\">\n<div>Experience managing a tax reporting vendor or reporting platform, including scoping, testing, and holding the vendor to a delivery calendar. the tax platform vendor experience is a plus.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgfDZnwAUWx0vC62TxtCcbMd\">\n<div>Experience building a function from a small base: writing the policy, designing the controls, hiring the team, and running the first cycle.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgiE5WfkqbHbJdQBp99eaImm\">\n<div>Ability to explain data and tax issues plainly to executives, engineers, and local compliance officers, and to run a steering committee.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgxvY3zXbFFSzwtSJTHB0REg\">\n<div>Judgment on when to escalate, comfort working across US, EU, and Asia time zones, and a record of meeting hard filing deadlines.<br><br><br></div>\n</li>\n</ul>\n<div>\n<h2 class=\"heading-2 ace-line old-record-id-doxlgfbZJMvxAEaXPQSShJ8ZEdf\">Nice to Haves</h2>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-doxlgIuTS8lTQUVwqDONZLL2UKb\">\n<div>Experience with US Form 1099-DA or 1099-B production, backup withholding, or Qualified Intermediary reporting.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgAfyuxU7JTz4dOICvKxWd3d\">\n<div>Experience with the DAC8 60-day account restriction process or equivalent undocumented account remediation at scale.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgzQmroSX5a0RqyjLBBpE9wg\">\n<div>Familiarity with GDPR requirements for sharing customer data with tax authorities, including data protection impact assessments.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgxoJ9UsQJz3K263NxGAQq5e\">\n<div>Python or similar scripting for data validation, and experience with data warehouse tools such as Databricks.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgNrizcmfolwMVmDtUsP0EAd\">\n<div>Experience working inside a Three Lines Model, including supporting second-line monitoring and Internal Audit.</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-doxlgSBw4GfKwwdhU7dGm9MlmRe\">\n<div>A CPA, chartered tax adviser, or equivalent; or a degree in data science, computer science, or accounting.<br><br></div>\n</li>\n</ul>\n<h2 class=\"heading-2 ace-line old-record-id-CmqsdZ2GTo6Z9VxuHx4ugzRRsm3\"><strong>Perks &amp; Benefits</strong></h2>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-XvQudJ7z0ouSnuxOibouMkKzsCc\">\n<div>Competitive total compensation package</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-GAzBdJXxLo291PxrthXurPeds4g\">\n<div>L&amp;D programs and Education subsidy for employees' growth and development</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-CKPxdgHeoosenzxCpV2uV32ysz0\">\n<div>Various team building programs and company events</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-CS34dAJCDoMDHxx95pZu43yjsxB\">\n<div>Comprehensive healthcare schemes for employees and dependants</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-Uqtsd4bN8oaHt7xyPlYuxmfcsob\">\n<div>More that we love to tell you along the process!<br><br></div>\n</li>\n</ul>\n<h2 class=\"ace-line ace-line old-record-id-ICVNdKGbzoyJvjx3MkouO6E4sSb\"><strong>OKX Statement:</strong></h2>\n<div class=\"ace-line ace-line old-record-id-I3fmdZuJFoTBq5x36pAufcDSstf\">OKX is committed to equal employment opportunities regardless of race, color, genetic information, creed, religion, sex, sexual orientation, gender identity, lawful alien status, national origin, age, marital status, and non-job related physical or mental disability, or protected veteran status. Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div><div class=\"content-conclusion\"><div><span class=\"text-only\"><span class=\"text-only\"><span class=\"text-only\">Notice:<br></span></span></span>\n<div><span class=\"text-only\"><span class=\"text-only\">All official </span><span class=\"text-only text-with-abbreviation text-with-abbreviation-bottomline\">OKX</span><span class=\"text-only\"> vacancies are published on this website.</span></span> <span class=\"text-only\"><span class=\"text-only\">While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. </span></span><strong><span class=\"text-only\"><span class=\"text-only\">If in doubt, please apply directly through our official careers website.</span></span></strong></div>\n</div>\n<div><span class=\"text-only\"><span class=\"text-only\">Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to&nbsp;</span><span class=\"text-only text-with-abbreviation text-with-abbreviation-bottomline\">OKX</span><span class=\"text-only\">'s </span></span><a class=\"link rich-text-anchor __anchor-intercept-flag__ text-content-link\" href=\"https://www.okx.com/en-eu/help/okx-candidate-privacy-notice\">Candidate Privacy Notice</a><span class=\"text-only\"><span class=\"text-only\">.</span></span></div></div>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs\">https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</a></p>",
+      "pubDate": "Fri, 27 Nov 2026 18:31:59 +0000",
+      "guid": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting",
+      "link": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    }
+  },
+  {
     "id": "wwr:maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "platform": "wwr",
     "external_id": "maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -22,7 +63,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T18:31:59.000Z",
-    "fetched_at": "2026-12-25T22:13:40.478Z",
+    "fetched_at": "2026-12-26T03:27:39.904Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7571/logo.gif",
@@ -60,7 +101,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T15:44:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.479Z",
+    "fetched_at": "2026-12-26T03:27:39.905Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7144/logo.gif",
@@ -103,7 +144,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T14:20:38.000Z",
-    "fetched_at": "2026-12-25T22:13:40.480Z",
+    "fetched_at": "2026-12-26T03:27:39.906Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7690/logo.gif",
@@ -145,7 +186,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T13:20:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.482Z",
+    "fetched_at": "2026-12-26T03:27:39.908Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7341/logo.gif",
@@ -187,7 +228,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T12:40:39.000Z",
-    "fetched_at": "2026-12-25T22:13:40.483Z",
+    "fetched_at": "2026-12-26T03:27:39.909Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7144/logo.gif",
@@ -233,7 +274,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T12:00:39.000Z",
-    "fetched_at": "2026-12-25T22:13:40.484Z",
+    "fetched_at": "2026-12-26T03:27:39.910Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7157/logo.gif",
@@ -281,7 +322,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T11:40:39.000Z",
-    "fetched_at": "2026-12-25T22:13:40.485Z",
+    "fetched_at": "2026-12-26T03:27:39.911Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7157/logo.gif",
@@ -324,7 +365,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T11:20:51.000Z",
-    "fetched_at": "2026-12-25T22:13:40.486Z",
+    "fetched_at": "2026-12-26T03:27:39.912Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7579/logo.gif",
@@ -369,7 +410,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T10:40:39.000Z",
-    "fetched_at": "2026-12-25T22:13:40.487Z",
+    "fetched_at": "2026-12-26T03:27:39.913Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7124/logo.gif",
@@ -409,7 +450,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T10:20:39.000Z",
-    "fetched_at": "2026-12-25T22:13:40.487Z",
+    "fetched_at": "2026-12-26T03:27:39.914Z",
     "raw": {
       "title": "ONE: Applied Scientist, Foundation Models",
       "region": "USA Only",
@@ -449,7 +490,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T06:03:06.000Z",
-    "fetched_at": "2026-12-25T22:13:40.488Z",
+    "fetched_at": "2026-12-26T03:27:39.916Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7549/logo.gif",
@@ -495,7 +536,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T06:02:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.490Z",
+    "fetched_at": "2026-12-26T03:27:39.917Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6903/logo.gif",
@@ -533,7 +574,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T06:02:03.000Z",
-    "fetched_at": "2026-12-25T22:13:40.491Z",
+    "fetched_at": "2026-12-26T03:27:39.918Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6904/logo.gif",
@@ -576,7 +617,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T06:02:03.000Z",
-    "fetched_at": "2026-12-25T22:13:40.492Z",
+    "fetched_at": "2026-12-26T03:27:39.919Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6904/logo.gif",
@@ -614,7 +655,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T06:01:41.000Z",
-    "fetched_at": "2026-12-25T22:13:40.493Z",
+    "fetched_at": "2026-12-26T03:27:39.921Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7571/logo.gif",
@@ -655,7 +696,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-27T06:01:29.000Z",
-    "fetched_at": "2026-12-25T22:13:40.494Z",
+    "fetched_at": "2026-12-26T03:27:39.921Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0016/0264/logo.gif",
@@ -693,7 +734,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-26T18:32:26.000Z",
-    "fetched_at": "2026-12-25T22:13:40.494Z",
+    "fetched_at": "2026-12-26T03:27:39.922Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0163/6989/logo.gif",
@@ -737,7 +778,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-26T18:31:47.000Z",
-    "fetched_at": "2026-12-25T22:13:40.496Z",
+    "fetched_at": "2026-12-26T03:27:39.923Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -777,7 +818,7 @@
       "Front-End Programming"
     ],
     "posted_at": "2026-11-26T18:31:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.496Z",
+    "fetched_at": "2026-12-26T03:27:39.924Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7080/logo.gif",
@@ -818,7 +859,7 @@
       "Front-End Programming"
     ],
     "posted_at": "2026-11-26T18:31:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.497Z",
+    "fetched_at": "2026-12-26T03:27:39.925Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7080/logo.gif",
@@ -859,7 +900,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-26T12:00:34.000Z",
-    "fetched_at": "2026-12-25T22:13:40.498Z",
+    "fetched_at": "2026-12-26T03:27:39.926Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7085/logo.gif",
@@ -897,7 +938,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-26T06:02:34.000Z",
-    "fetched_at": "2026-12-25T22:13:40.499Z",
+    "fetched_at": "2026-12-26T03:27:39.927Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0170/9103/logo.gif",
@@ -935,7 +976,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-26T06:02:29.000Z",
-    "fetched_at": "2026-12-25T22:13:40.500Z",
+    "fetched_at": "2026-12-26T03:27:39.928Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0170/9103/logo.gif",
@@ -975,7 +1016,7 @@
       "Full-Stack Programming"
     ],
     "posted_at": "2026-11-26T06:02:20.000Z",
-    "fetched_at": "2026-12-25T22:13:40.501Z",
+    "fetched_at": "2026-12-26T03:27:39.929Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7571/logo.gif",
@@ -988,46 +1029,6 @@
       "pubDate": "Thu, 26 Nov 2026 06:02:20 +0000",
       "guid": "https://weworkremotely.com/remote-jobs/maven-clinic-regional-vice-president-taft-hartley-labor",
       "link": "https://weworkremotely.com/remote-jobs/maven-clinic-regional-vice-president-taft-hartley-labor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-    }
-  },
-  {
-    "id": "wwr:volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "platform": "wwr",
-    "external_id": "volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "title": "Transcriptionist Reviewer - Telugu (Freelance)",
-    "company": "Volga Partners",
-    "description": "Headquarters: Singapore URL: https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners Company Overview&nbsp; Volga Partners, a U.S.-based company, specializes in Artificial Intelligence and machine learning, catering to top technology giants and multinational corporations. Beyond that, we offer a spectrum of services including IT, business process outsourcing, advanced professional services, and crowd sourcing in both established and emerging markets.&nbsp; Our client is seeking experienced language professionals for an ongoing project. This is a freelance/task-based engagement, and all work will be coordinated with the project team.&nbsp; Please review the mandatory requirements before applying:&nbsp; Must have professional fluency in English and the Telugu, including strong listening comprehension, grammar, and orthography.&nbsp; Must be comfortable and understand this is a task-based, short-term project role. &nbsp; The project is expected to run for approximately 15–20 days, and candidates must be available for at least 4 hours per day, based on their preferred working hours. The final schedule and delivery timeline will be confirmed before engagement.&nbsp; All required NDAs and onboarding documentation must be completed before access to project data is granted.&nbsp; &nbsp; &nbsp; Mandatory Requirements:&nbsp; Must have reliable high-speed internet and a functioning device (laptop, desktop, etc.) to ensure seamless communication and productivity.&nbsp; ·Urgency: Due to the nature of the role, it is essential that all candidates have these resources in place from day one to avoid any delays in onboarding or task completion.&nbsp; &nbsp; About the Project&nbsp; We're looking for experienced language professionals to create and check highly accurate, word-for-word transcripts of real call center recordings. These transcripts will be used as a trusted reference to test how well speech recognition software performs. &nbsp; The work happens in two stages: one person creates and edits the transcript, and a second person independently reviews it.&nbsp; We'll provide the speaker labels, audio segments, and timestamps for you. The finished transcripts will be delivered in a structured file format.&nbsp; Openings&nbsp; Languages: Telugu Openings per language: 3 Editors and 3 Reviewers&nbsp; Total positions: 12 across two languages (6 per language)&nbsp; &nbsp; Areas of Expertise We're Seeking&nbsp; We are recruiting language professionals with knowledge and experience in one or more of the following areas:&nbsp; Audio transcription and linguistic editing.&nbsp; Verbatim transcription of natural conversational speech.&nbsp; Telugu linguistics, grammar, orthography, and language conventions.&nbsp; Call center and customer support conversation transcription.&nbsp; Regional accents, dialects, colloquial expressions, and informal speech.&nbsp; Multi-speaker conversations and overlapping speech.&nbsp; Linguistic quality assurance and transcription review.&nbsp; Audio annotation and speech recognition dataset development.&nbsp; Application of detailed transcription and annotation guidelines.&nbsp; Identification and correction of linguistic inaccuracies, omissions, and inconsistencies.&nbsp; Onboarding &amp; Compliance Requirements&nbsp; All global contractors will be onboarded through our platform, Deel.com, to ensure alignment with international compliance standards. Successful completion of onboarding is required to begin work, which includes submitting the necessary documentation within the specified timeline. Candidates should be prepared to provide accurate and compliant documents according to the requirements of their region.&nbsp; This role is a 1099 independent contractor position. Please note that this classification may vary based on your location and local regulations. We encourage applicants outside of the US to familiarize themselves with their country's tax laws and regulations regarding independent contracting. For most candidates outside of the US, a W-8 BEN form is provided.&nbsp; Compensation&nbsp; Compensation varies by language and expertise&nbsp;level.&nbsp; $5 to $7 USD/Per Hour&nbsp; This is a remote freelance opportunity. Please note that available hours depend on the volume of tasks provided by the client. We look forward to receiving your application.&nbsp; POSITION 1: Transcription Editor&nbsp; Experience: 4+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience&nbsp; Key Responsibilities&nbsp; Transcription: Listen to call center recordings and produce strictly verbatim transcripts in the original spoken language.&nbsp; Verbatim Accuracy: Capture filler words and preserve spoken wording without paraphrasing or correcting grammar.&nbsp; Speaker Handling: Work accurately with single-speaker recordings, multiple speakers, and overlapping speech.&nbsp; Unintelligible Speech: Mark completely indiscernible speech with the prescribed unintelligible tag instead of guessing.&nbsp; Tool Compliance: Complete all transcription and editing within uLabel, following project annotation guidelines.&nbsp; Feedback Incorporation: Incorporate reviewer feedback and resolve transcription issues before submission.&nbsp; Confidentiality: Maintain confidentiality and follow approved data access and handling procedures.&nbsp; Required Qualifications&nbsp; Advanced&nbsp;proficiency in Telugu, including strong listening comprehension, grammar, and orthography.&nbsp; 4+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience.&nbsp; Strong attention to detail and the ability to interpret conversational speech, varied accents, and challenging audio.&nbsp; Ability to follow detailed annotation guidelines and apply feedback consistently.&nbsp; Comfort working with digital transcription or annotation tools.&nbsp; Ability to work remotely while complying with confidentiality and data security requirements.&nbsp; Preferred Qualifications&nbsp; Experience transcribing call center or customer support conversations.&nbsp; Experience preparing or reviewing datasets for speech recognition or AI evaluation.&nbsp; Familiarity with verbatim transcription and multi-stage quality review.&nbsp; POSITION 2: Transcription Reviewer&nbsp; Experience: 7+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience&nbsp; Key Responsibilities&nbsp; Review: Review editor-prepared transcripts against the source audio for accuracy, completeness, and adherence to verbatim guidelines.&nbsp; Error Identification: Identify and correct omissions, substitutions, unsupported additions, and inconsistent treatment of filler words or unclear speech.&nbsp; Linguistic Resolution: Resolve difficult linguistic cases and provide clear, actionable feedback to Editors.&nbsp; Consistency: Maintain consistent transcription standards.&nbsp; Workflow Management: Complete the review stage within uLabel and support quality checks and rework before final delivery.&nbsp; Escalation: Escalate unresolved audio ambiguities and guideline questions to the project team.&nbsp; Required Qualifications&nbsp; Advanced proficiency in Telugu, including strong listening comprehension, grammar, and orthography.&nbsp; 7+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience.&nbsp; Strong attention to detail and the ability to interpret conversational speech, varied accents, and challenging audio.&nbsp; Ability to follow detailed annotation guidelines and apply feedback consistently.&nbsp; Comfort working with digital transcription or annotation tools.&nbsp; Ability to work remotely while complying with confidentiality and data security requirements.&nbsp; Preferred Qualifications&nbsp; Experience transcribing call center or customer support conversations.&nbsp; Experience preparing or reviewing datasets for speech recognition or AI evaluation.&nbsp; Familiarity with verbatim transcription and multi-stage quality review.&nbsp; Workflow and Deliverables&nbsp; Two-stage human workflow: transcription/editing followed by independent review.&nbsp; uLabel provides speaker diarization, segmentation, and timestamps.&nbsp; Final transcripts support downstream ASR scoring, with JSON as the proposed delivery format.&nbsp; Availability and Engagement Terms&nbsp; Candidates should be available for onboarding, production, review, and rework during a short-term project.&nbsp; Planning currently assumes a 15–20 day window with availability of at least 4 hours per day, based on preferred working hours; the final schedule and delivery timeline will be confirmed before engagement. The project is expected to begin promptly once resources are confirmed.&nbsp; This is a freelance/task-based engagement; work availability depends on project volume and may vary.&nbsp; All required NDAs and onboarding documentation must be completed before access to project data is granted.&nbsp; To apply: https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-    "url": "https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_type": null,
-    "contract_type": "full-time",
-    "experience_level": "senior",
-    "location": "Remote",
-    "remote_type": "remote",
-    "timezone": null,
-    "tech_stack": [
-      "machine-learning"
-    ],
-    "tags": [
-      "programming",
-      "Full-Stack Programming"
-    ],
-    "posted_at": "2026-11-26T03:20:10.000Z",
-    "fetched_at": "2026-12-25T22:13:40.503Z",
-    "raw": {
-      "media:content": {
-        "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7071/logo.gif",
-        "@_type": "image/png"
-      },
-      "title": "Volga Partners: Transcriptionist Reviewer - Telugu (Freelance)",
-      "region": "Asia Only",
-      "category": "Full-Stack Programming",
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7071/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Singapore\n    <br /><strong>URL:</strong> <a href=\"https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners\">https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners</a>\n</p>\n\n<p>Company Overview&nbsp;</p><p>Volga Partners, a U.S.-based company, specializes in Artificial Intelligence and machine learning, catering to top technology giants and multinational corporations. Beyond that, we offer a spectrum of services including IT, business process outsourcing, advanced professional services, and crowd sourcing in both established and emerging markets.&nbsp;</p><p>Our client is seeking experienced language professionals for an ongoing project. This is a freelance/task-based engagement, and all work will be coordinated with the project team.&nbsp;</p><p></p><p>Please review the mandatory requirements before applying:&nbsp;</p><ul><li>Must have professional fluency in English and the Telugu, including strong listening comprehension, grammar, and orthography.&nbsp;</li></ul><ul><li>Must be comfortable and understand this is a task-based, short-term project role. &nbsp;</li></ul><ul><li>The project is expected to run for approximately 15–20 days, and candidates must be available for at least 4 hours per day, based on their preferred working hours. The final schedule and delivery timeline will be confirmed before engagement.&nbsp;</li></ul><ul><li>All required NDAs and onboarding documentation must be completed before access to project data is granted.&nbsp;</li></ul><p>&nbsp;</p><p>&nbsp;</p><p>Mandatory Requirements:&nbsp;</p><ul><li>Must have reliable high-speed internet and a functioning device (laptop, desktop, etc.) to ensure seamless communication and productivity.&nbsp;</li></ul><ul><li>·Urgency: Due to the nature of the role, it is essential that all candidates have these resources in place from day one to avoid any delays in onboarding or task completion.&nbsp;</li></ul><p>&nbsp;</p><p>About the Project&nbsp;</p><p>We're looking for experienced language professionals to create and check highly accurate, word-for-word transcripts of real call center recordings. These transcripts will be used as a trusted reference to test how well speech recognition software performs. &nbsp;</p><p></p><p>The work happens in two stages: one person creates and edits the transcript, and a second person independently reviews it.&nbsp;</p><ul><li>We'll provide the speaker labels, audio segments, and timestamps for you. The finished transcripts will be delivered in a structured file format.&nbsp;</li></ul><p></p><p>Openings&nbsp;</p><ul><li>Languages: Telugu</li></ul><ul><li>Openings per language: 3 Editors and 3 Reviewers&nbsp;</li></ul><ul><li>Total positions: 12 across two languages (6 per language)&nbsp;</li></ul><p>&nbsp;</p><p>Areas of Expertise We're Seeking&nbsp;</p><p>We are recruiting language professionals with knowledge and experience in one or more of the following areas:&nbsp;</p><ul><li>Audio transcription and linguistic editing.&nbsp;</li></ul><ul><li>Verbatim transcription of natural conversational speech.&nbsp;</li></ul><ul><li>Telugu linguistics, grammar, orthography, and language conventions.&nbsp;</li></ul><ul><li>Call center and customer support conversation transcription.&nbsp;</li></ul><ul><li>Regional accents, dialects, colloquial expressions, and informal speech.&nbsp;</li></ul><ul><li>Multi-speaker conversations and overlapping speech.&nbsp;</li></ul><ul><li>Linguistic quality assurance and transcription review.&nbsp;</li></ul><ul><li>Audio annotation and speech recognition dataset development.&nbsp;</li></ul><ul><li>Application of detailed transcription and annotation guidelines.&nbsp;</li></ul><ul><li>Identification and correction of linguistic inaccuracies, omissions, and inconsistencies.&nbsp;</li></ul><p></p><p>Onboarding &amp; Compliance Requirements&nbsp;</p><p>All global contractors will be onboarded through our platform, Deel.com, to ensure alignment with international compliance standards. Successful completion of onboarding is required to begin work, which includes submitting the necessary documentation within the specified timeline. Candidates should be prepared to provide accurate and compliant documents according to the requirements of their region.&nbsp;</p><p>This role is a 1099 independent contractor position. Please note that this classification may vary based on your location and local regulations. We encourage applicants outside of the US to familiarize themselves with their country's tax laws and regulations regarding independent contracting. For most candidates outside of the US, a W-8 BEN form is provided.&nbsp;</p><p></p><p>Compensation&nbsp;</p><p>Compensation varies by language and expertise&nbsp;level.&nbsp;</p><ul><li>$5 to $7 USD/Per Hour&nbsp;</li></ul><p></p><p>This is a remote freelance opportunity. Please note that available hours depend on the volume of tasks provided by the client. We look forward to receiving your application.&nbsp;</p>\n<p>POSITION 1: Transcription Editor&nbsp;</p><p>Experience: 4+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience&nbsp;</p><p></p><p>Key Responsibilities&nbsp;</p><ul><li>Transcription: Listen to call center recordings and produce strictly verbatim transcripts in the original spoken language.&nbsp;</li></ul><ul><li>Verbatim Accuracy: Capture filler words and preserve spoken wording without paraphrasing or correcting grammar.&nbsp;</li></ul><ul><li>Speaker Handling: Work accurately with single-speaker recordings, multiple speakers, and overlapping speech.&nbsp;</li></ul><ul><li>Unintelligible Speech: Mark completely indiscernible speech with the prescribed unintelligible tag instead of guessing.&nbsp;</li></ul><ul><li>Tool Compliance: Complete all transcription and editing within uLabel, following project annotation guidelines.&nbsp;</li></ul><ul><li>Feedback Incorporation: Incorporate reviewer feedback and resolve transcription issues before submission.&nbsp;</li></ul><ul><li>Confidentiality: Maintain confidentiality and follow approved data access and handling procedures.&nbsp;</li></ul><p>Required Qualifications&nbsp;</p><ul><li>Advanced&nbsp;proficiency in Telugu, including strong listening comprehension, grammar, and orthography.&nbsp;</li></ul><ul><li>4+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience.&nbsp;</li></ul><ul><li>Strong attention to detail and the ability to interpret conversational speech, varied accents, and challenging audio.&nbsp;</li></ul><ul><li>Ability to follow detailed annotation guidelines and apply feedback consistently.&nbsp;</li></ul><ul><li>Comfort working with digital transcription or annotation tools.&nbsp;</li></ul><ul><li>Ability to work remotely while complying with confidentiality and data security requirements.&nbsp;</li></ul><p>Preferred Qualifications&nbsp;</p><ul><li>Experience transcribing call center or customer support conversations.&nbsp;</li></ul><ul><li>Experience preparing or reviewing datasets for speech recognition or AI evaluation.&nbsp;</li></ul><ul><li>Familiarity with verbatim transcription and multi-stage quality review.&nbsp;</li></ul><p></p><p></p><p>POSITION 2: Transcription Reviewer&nbsp;</p><p>Experience: 7+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience&nbsp;</p><p>Key Responsibilities&nbsp;</p><ul><li>Review: Review editor-prepared transcripts against the source audio for accuracy, completeness, and adherence to verbatim guidelines.&nbsp;</li></ul><ul><li>Error Identification: Identify and correct omissions, substitutions, unsupported additions, and inconsistent treatment of filler words or unclear speech.&nbsp;</li></ul><ul><li>Linguistic Resolution: Resolve difficult linguistic cases and provide clear, actionable feedback to Editors.&nbsp;</li></ul><ul><li>Consistency: Maintain consistent transcription standards.&nbsp;</li></ul><ul><li>Workflow Management: Complete the review stage within uLabel and support quality checks and rework before final delivery.&nbsp;</li></ul><ul><li>Escalation: Escalate unresolved audio ambiguities and guideline questions to the project team.&nbsp;</li></ul><p></p><p>Required Qualifications&nbsp;</p><ul><li>Advanced proficiency in Telugu, including strong listening comprehension, grammar, and orthography.&nbsp;</li></ul><ul><li>7+ years of relevant transcription, linguistic review, language interpretation, or language quality assurance experience.&nbsp;</li></ul><ul><li>Strong attention to detail and the ability to interpret conversational speech, varied accents, and challenging audio.&nbsp;</li></ul><ul><li>Ability to follow detailed annotation guidelines and apply feedback consistently.&nbsp;</li></ul><ul><li>Comfort working with digital transcription or annotation tools.&nbsp;</li></ul><ul><li>Ability to work remotely while complying with confidentiality and data security requirements.&nbsp;</li></ul><p></p><p>Preferred Qualifications&nbsp;</p><ul><li>Experience transcribing call center or customer support conversations.&nbsp;</li></ul><ul><li>Experience preparing or reviewing datasets for speech recognition or AI evaluation.&nbsp;</li></ul><ul><li>Familiarity with verbatim transcription and multi-stage quality review.&nbsp;</li></ul><p></p><p>Workflow and Deliverables&nbsp;</p><ul><li>Two-stage human workflow: transcription/editing followed by independent review.&nbsp;</li></ul><ul><li>uLabel provides speaker diarization, segmentation, and timestamps.&nbsp;</li></ul><ul><li>Final transcripts support downstream ASR scoring, with JSON as the proposed delivery format.&nbsp;</li></ul><p></p><p>Availability and Engagement Terms&nbsp;</p><ul><li>Candidates should be available for onboarding, production, review, and rework during a short-term project.&nbsp;</li></ul><ul><li>Planning currently assumes a 15–20 day window with availability of at least 4 hours per day, based on preferred working hours; the final schedule and delivery timeline will be confirmed before engagement. The project is expected to begin promptly once resources are confirmed.&nbsp;</li></ul><ul><li>This is a freelance/task-based engagement; work availability depends on project volume and may vary.&nbsp;</li></ul><ul><li>All required NDAs and onboarding documentation must be completed before access to project data is granted.&nbsp;</li></ul>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
-      "pubDate": "Thu, 26 Nov 2026 03:20:10 +0000",
-      "guid": "https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance",
-      "link": "https://weworkremotely.com/remote-jobs/volga-partners-transcriptionist-reviewer-telugu-freelance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   },
   {
@@ -1056,7 +1057,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-10-27T03:42:29.000Z",
-    "fetched_at": "2026-12-25T22:13:40.739Z",
+    "fetched_at": "2026-12-26T03:27:40.176Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/5346/logo.gif",
@@ -1106,7 +1107,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-25T11:00:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.741Z",
+    "fetched_at": "2026-12-26T03:27:40.178Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/4137/logo.gif",
@@ -1156,7 +1157,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-25T10:40:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.742Z",
+    "fetched_at": "2026-12-26T03:27:40.179Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
@@ -1206,7 +1207,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-25T10:20:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.743Z",
+    "fetched_at": "2026-12-26T03:27:40.180Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
@@ -1249,7 +1250,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-25T09:20:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.744Z",
+    "fetched_at": "2026-12-26T03:27:40.181Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -1301,7 +1302,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T17:20:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.745Z",
+    "fetched_at": "2026-12-26T03:27:40.182Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0156/3691/logo.gif",
@@ -1348,7 +1349,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T17:00:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.746Z",
+    "fetched_at": "2026-12-26T03:27:40.183Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0156/3691/logo.gif",
@@ -1396,7 +1397,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T16:40:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.747Z",
+    "fetched_at": "2026-12-26T03:27:40.184Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0156/3691/logo.gif",
@@ -1441,7 +1442,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T16:20:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.748Z",
+    "fetched_at": "2026-12-26T03:27:40.185Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/4137/logo.gif",
@@ -1493,7 +1494,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T16:00:23.000Z",
-    "fetched_at": "2026-12-25T22:13:40.749Z",
+    "fetched_at": "2026-12-26T03:27:40.186Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/4137/logo.gif",
@@ -1540,7 +1541,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T13:00:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.750Z",
+    "fetched_at": "2026-12-26T03:27:40.187Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7157/logo.gif",
@@ -1586,7 +1587,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T12:40:20.000Z",
-    "fetched_at": "2026-12-25T22:13:40.752Z",
+    "fetched_at": "2026-12-26T03:27:40.189Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7414/logo.gif",
@@ -1632,7 +1633,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-24T12:00:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.753Z",
+    "fetched_at": "2026-12-26T03:27:40.190Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7371/logo.gif",
@@ -1680,7 +1681,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-23T21:00:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.754Z",
+    "fetched_at": "2026-12-26T03:27:40.191Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0156/3691/logo.gif",
@@ -1733,7 +1734,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-23T12:40:20.000Z",
-    "fetched_at": "2026-12-25T22:13:40.754Z",
+    "fetched_at": "2026-12-26T03:27:40.192Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7241/logo.gif",
@@ -1779,7 +1780,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T23:00:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.755Z",
+    "fetched_at": "2026-12-26T03:27:40.193Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7692/logo.gif",
@@ -1825,7 +1826,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T21:20:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.756Z",
+    "fetched_at": "2026-12-26T03:27:40.194Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7692/logo.gif",
@@ -1872,7 +1873,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T20:20:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.757Z",
+    "fetched_at": "2026-12-26T03:27:40.195Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0015/6713/logo.gif",
@@ -1918,7 +1919,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T19:40:26.000Z",
-    "fetched_at": "2026-12-25T22:13:40.759Z",
+    "fetched_at": "2026-12-26T03:27:40.197Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7586/logo.gif",
@@ -1971,7 +1972,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T13:20:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.759Z",
+    "fetched_at": "2026-12-26T03:27:40.198Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0156/3691/logo.gif",
@@ -2016,7 +2017,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T13:07:01.000Z",
-    "fetched_at": "2026-12-25T22:13:40.761Z",
+    "fetched_at": "2026-12-26T03:27:40.199Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/5537/logo.gif",
@@ -2059,7 +2060,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T07:40:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.761Z",
+    "fetched_at": "2026-12-26T03:27:40.200Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7054/logo.gif",
@@ -2109,7 +2110,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T07:20:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.762Z",
+    "fetched_at": "2026-12-26T03:27:40.200Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0161/8982/logo.gif",
@@ -2152,7 +2153,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T07:00:09.000Z",
-    "fetched_at": "2026-12-25T22:13:40.763Z",
+    "fetched_at": "2026-12-26T03:27:40.201Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -2203,7 +2204,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-22T04:00:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.764Z",
+    "fetched_at": "2026-12-26T03:27:40.202Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -2249,7 +2250,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T12:07:41.000Z",
-    "fetched_at": "2026-12-25T22:13:40.764Z",
+    "fetched_at": "2026-12-26T03:27:40.203Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0015/6713/logo.gif",
@@ -2297,7 +2298,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T11:58:15.000Z",
-    "fetched_at": "2026-12-25T22:13:40.765Z",
+    "fetched_at": "2026-12-26T03:27:40.204Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0161/4219/logo.gif",
@@ -2345,7 +2346,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T11:53:41.000Z",
-    "fetched_at": "2026-12-25T22:13:40.767Z",
+    "fetched_at": "2026-12-26T03:27:40.206Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7692/logo.gif",
@@ -2391,7 +2392,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T11:25:24.000Z",
-    "fetched_at": "2026-12-25T22:13:40.769Z",
+    "fetched_at": "2026-12-26T03:27:40.208Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/4137/logo.gif",
@@ -2439,7 +2440,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T11:24:13.000Z",
-    "fetched_at": "2026-12-25T22:13:40.770Z",
+    "fetched_at": "2026-12-26T03:27:40.209Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0156/3691/logo.gif",
@@ -2491,7 +2492,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T11:11:59.000Z",
-    "fetched_at": "2026-12-25T22:13:40.771Z",
+    "fetched_at": "2026-12-26T03:27:40.210Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7692/logo.gif",
@@ -2537,7 +2538,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T11:00:09.000Z",
-    "fetched_at": "2026-12-25T22:13:40.772Z",
+    "fetched_at": "2026-12-26T03:27:40.211Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/4137/logo.gif",
@@ -2589,7 +2590,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T10:58:34.000Z",
-    "fetched_at": "2026-12-25T22:13:40.772Z",
+    "fetched_at": "2026-12-26T03:27:40.212Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0156/3691/logo.gif",
@@ -2640,7 +2641,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-21T10:55:37.000Z",
-    "fetched_at": "2026-12-25T22:13:40.773Z",
+    "fetched_at": "2026-12-26T03:27:40.213Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/4137/logo.gif",
@@ -2683,7 +2684,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-19T13:40:07.000Z",
-    "fetched_at": "2026-12-25T22:13:40.775Z",
+    "fetched_at": "2026-12-26T03:27:40.215Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/4137/logo.gif",
@@ -2732,7 +2733,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-19T12:00:09.000Z",
-    "fetched_at": "2026-12-25T22:13:40.776Z",
+    "fetched_at": "2026-12-26T03:27:40.216Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7371/logo.gif",
@@ -2781,7 +2782,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-19T11:40:07.000Z",
-    "fetched_at": "2026-12-25T22:13:40.777Z",
+    "fetched_at": "2026-12-26T03:27:40.217Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/5417/logo.gif",
@@ -2827,7 +2828,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-17T13:40:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.778Z",
+    "fetched_at": "2026-12-26T03:27:40.218Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0015/6713/logo.gif",
@@ -2870,7 +2871,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-16T20:40:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.779Z",
+    "fetched_at": "2026-12-26T03:27:40.219Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7098/logo.gif",
@@ -2920,7 +2921,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-16T17:00:30.000Z",
-    "fetched_at": "2026-12-25T22:13:40.780Z",
+    "fetched_at": "2026-12-26T03:27:40.220Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7414/logo.gif",
@@ -2969,7 +2970,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-15T20:40:07.000Z",
-    "fetched_at": "2026-12-25T22:13:40.781Z",
+    "fetched_at": "2026-12-26T03:27:40.221Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7448/logo.gif",
@@ -3018,7 +3019,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-14T17:20:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.783Z",
+    "fetched_at": "2026-12-26T03:27:40.223Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7414/logo.gif",
@@ -3069,7 +3070,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-13T18:32:57.000Z",
-    "fetched_at": "2026-12-25T22:13:40.783Z",
+    "fetched_at": "2026-12-26T03:27:40.224Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -3116,7 +3117,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-13T18:31:50.000Z",
-    "fetched_at": "2026-12-25T22:13:40.784Z",
+    "fetched_at": "2026-12-26T03:27:40.225Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -3169,7 +3170,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-12T18:32:14.000Z",
-    "fetched_at": "2026-12-25T22:13:40.785Z",
+    "fetched_at": "2026-12-26T03:27:40.226Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
@@ -3216,7 +3217,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-12T18:30:53.000Z",
-    "fetched_at": "2026-12-25T22:13:40.786Z",
+    "fetched_at": "2026-12-26T03:27:40.226Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0161/9004/logo.gif",
@@ -3267,7 +3268,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-11T18:34:43.000Z",
-    "fetched_at": "2026-12-25T22:13:40.787Z",
+    "fetched_at": "2026-12-26T03:27:40.228Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0018/5675/logo.gif",
@@ -3315,7 +3316,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-11T18:33:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.788Z",
+    "fetched_at": "2026-12-26T03:27:40.229Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
@@ -3358,7 +3359,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-11T18:32:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.789Z",
+    "fetched_at": "2026-12-26T03:27:40.230Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -3405,7 +3406,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-11T18:32:34.000Z",
-    "fetched_at": "2026-12-25T22:13:40.790Z",
+    "fetched_at": "2026-12-26T03:27:40.232Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0075/9358/logo.gif",
@@ -3456,7 +3457,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T19:20:19.000Z",
-    "fetched_at": "2026-12-25T22:13:40.791Z",
+    "fetched_at": "2026-12-26T03:27:40.232Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7629/logo.gif",
@@ -3507,7 +3508,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T19:00:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.791Z",
+    "fetched_at": "2026-12-26T03:27:40.233Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7629/logo.gif",
@@ -3562,7 +3563,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T18:34:35.000Z",
-    "fetched_at": "2026-12-25T22:13:40.793Z",
+    "fetched_at": "2026-12-26T03:27:40.234Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0015/7418/logo.gif",
@@ -3613,7 +3614,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T18:34:07.000Z",
-    "fetched_at": "2026-12-25T22:13:40.794Z",
+    "fetched_at": "2026-12-26T03:27:40.235Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
@@ -3656,7 +3657,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T18:33:53.000Z",
-    "fetched_at": "2026-12-25T22:13:40.794Z",
+    "fetched_at": "2026-12-26T03:27:40.236Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -3707,7 +3708,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T18:33:40.000Z",
-    "fetched_at": "2026-12-25T22:13:40.796Z",
+    "fetched_at": "2026-12-26T03:27:40.238Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0018/5675/logo.gif",
@@ -3758,7 +3759,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T18:33:36.000Z",
-    "fetched_at": "2026-12-25T22:13:40.797Z",
+    "fetched_at": "2026-12-26T03:27:40.239Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0018/5675/logo.gif",
@@ -3810,7 +3811,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T18:31:40.000Z",
-    "fetched_at": "2026-12-25T22:13:40.799Z",
+    "fetched_at": "2026-12-26T03:27:40.241Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -3853,7 +3854,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T18:31:40.000Z",
-    "fetched_at": "2026-12-25T22:13:40.800Z",
+    "fetched_at": "2026-12-26T03:27:40.243Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -3908,7 +3909,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T11:40:17.000Z",
-    "fetched_at": "2026-12-25T22:13:40.801Z",
+    "fetched_at": "2026-12-26T03:27:40.244Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7243/logo.gif",
@@ -3961,7 +3962,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-10T03:20:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.802Z",
+    "fetched_at": "2026-12-26T03:27:40.245Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7458/logo.gif",
@@ -4007,7 +4008,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T18:40:16.000Z",
-    "fetched_at": "2026-12-25T22:13:40.803Z",
+    "fetched_at": "2026-12-26T03:27:40.246Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7371/logo.gif",
@@ -4052,7 +4053,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T18:34:17.000Z",
-    "fetched_at": "2026-12-25T22:13:40.804Z",
+    "fetched_at": "2026-12-26T03:27:40.247Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7567/logo.gif",
@@ -4102,7 +4103,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T18:32:09.000Z",
-    "fetched_at": "2026-12-25T22:13:40.806Z",
+    "fetched_at": "2026-12-26T03:27:40.249Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -4153,7 +4154,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T18:31:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.807Z",
+    "fetched_at": "2026-12-26T03:27:40.250Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0018/5675/logo.gif",
@@ -4204,7 +4205,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T18:31:36.000Z",
-    "fetched_at": "2026-12-25T22:13:40.808Z",
+    "fetched_at": "2026-12-26T03:27:40.251Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0018/5675/logo.gif",
@@ -4252,7 +4253,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T18:30:46.000Z",
-    "fetched_at": "2026-12-25T22:13:40.809Z",
+    "fetched_at": "2026-12-26T03:27:40.252Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0161/4203/logo.gif",
@@ -4300,7 +4301,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T11:40:18.000Z",
-    "fetched_at": "2026-12-25T22:13:40.810Z",
+    "fetched_at": "2026-12-26T03:27:40.253Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7399/logo.gif",
@@ -4348,7 +4349,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T11:20:19.000Z",
-    "fetched_at": "2026-12-25T22:13:40.811Z",
+    "fetched_at": "2026-12-26T03:27:40.254Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7399/logo.gif",
@@ -4400,7 +4401,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T06:03:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.812Z",
+    "fetched_at": "2026-12-26T03:27:40.256Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -4443,7 +4444,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T06:02:36.000Z",
-    "fetched_at": "2026-12-25T22:13:40.814Z",
+    "fetched_at": "2026-12-26T03:27:40.258Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -4503,7 +4504,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T06:02:29.000Z",
-    "fetched_at": "2026-12-25T22:13:40.815Z",
+    "fetched_at": "2026-12-26T03:27:40.259Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -4553,7 +4554,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-09T06:01:27.000Z",
-    "fetched_at": "2026-12-25T22:13:40.816Z",
+    "fetched_at": "2026-12-26T03:27:40.260Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7554/logo.gif",
@@ -4599,7 +4600,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T23:00:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.817Z",
+    "fetched_at": "2026-12-26T03:27:40.261Z",
     "raw": {
       "title": "AppGate Cybersecurity, Inc.: Cloud DevOps Engineer",
       "region": "USA Only",
@@ -4644,7 +4645,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T18:34:33.000Z",
-    "fetched_at": "2026-12-25T22:13:40.818Z",
+    "fetched_at": "2026-12-26T03:27:40.262Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7755/logo.gif",
@@ -4691,7 +4692,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T18:33:59.000Z",
-    "fetched_at": "2026-12-25T22:13:40.819Z",
+    "fetched_at": "2026-12-26T03:27:40.263Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0170/9103/logo.gif",
@@ -4742,7 +4743,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T18:33:03.000Z",
-    "fetched_at": "2026-12-25T22:13:40.820Z",
+    "fetched_at": "2026-12-26T03:27:40.264Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -4790,7 +4791,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T15:40:10.000Z",
-    "fetched_at": "2026-12-25T22:13:40.820Z",
+    "fetched_at": "2026-12-26T03:27:40.265Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7335/logo.gif",
@@ -4836,7 +4837,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T11:00:08.000Z",
-    "fetched_at": "2026-12-25T22:13:40.822Z",
+    "fetched_at": "2026-12-26T03:27:40.266Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7485/logo.gif",
@@ -4885,7 +4886,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T08:40:09.000Z",
-    "fetched_at": "2026-12-25T22:13:40.822Z",
+    "fetched_at": "2026-12-26T03:27:40.267Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7469/logo.gif",
@@ -4939,7 +4940,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T08:20:09.000Z",
-    "fetched_at": "2026-12-25T22:13:40.823Z",
+    "fetched_at": "2026-12-26T03:27:40.268Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7469/logo.gif",
@@ -5000,7 +5001,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T08:00:11.000Z",
-    "fetched_at": "2026-12-25T22:13:40.824Z",
+    "fetched_at": "2026-12-26T03:27:40.269Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7469/logo.gif",
@@ -5047,7 +5048,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-08T06:03:09.000Z",
-    "fetched_at": "2026-12-25T22:13:40.825Z",
+    "fetched_at": "2026-12-26T03:27:40.270Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0161/9004/logo.gif",
@@ -5093,7 +5094,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T18:34:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.826Z",
+    "fetched_at": "2026-12-26T03:27:40.271Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -5139,7 +5140,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T18:34:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.827Z",
+    "fetched_at": "2026-12-26T03:27:40.272Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -5187,7 +5188,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T18:34:07.000Z",
-    "fetched_at": "2026-12-25T22:13:40.828Z",
+    "fetched_at": "2026-12-26T03:27:40.273Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -5239,7 +5240,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T18:33:12.000Z",
-    "fetched_at": "2026-12-25T22:13:40.829Z",
+    "fetched_at": "2026-12-26T03:27:40.274Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0015/3158/logo.gif",
@@ -5287,7 +5288,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T18:31:38.000Z",
-    "fetched_at": "2026-12-25T22:13:40.831Z",
+    "fetched_at": "2026-12-26T03:27:40.276Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6814/logo.gif",
@@ -5334,7 +5335,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T06:05:17.000Z",
-    "fetched_at": "2026-12-25T22:13:40.832Z",
+    "fetched_at": "2026-12-26T03:27:40.277Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7068/logo.gif",
@@ -5377,7 +5378,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T06:04:46.000Z",
-    "fetched_at": "2026-12-25T22:13:40.833Z",
+    "fetched_at": "2026-12-26T03:27:40.278Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -5440,7 +5441,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T06:04:13.000Z",
-    "fetched_at": "2026-12-25T22:13:40.834Z",
+    "fetched_at": "2026-12-26T03:27:40.279Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -5503,7 +5504,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T06:03:55.000Z",
-    "fetched_at": "2026-12-25T22:13:40.835Z",
+    "fetched_at": "2026-12-26T03:27:40.280Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -5546,7 +5547,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T06:03:11.000Z",
-    "fetched_at": "2026-12-25T22:13:40.837Z",
+    "fetched_at": "2026-12-26T03:27:40.282Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -5593,7 +5594,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T06:02:53.000Z",
-    "fetched_at": "2026-12-25T22:13:40.838Z",
+    "fetched_at": "2026-12-26T03:27:40.283Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -5643,7 +5644,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-07T06:01:17.000Z",
-    "fetched_at": "2026-12-25T22:13:40.839Z",
+    "fetched_at": "2026-12-26T03:27:40.285Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6706/logo.gif",
@@ -5705,7 +5706,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T18:33:44.000Z",
-    "fetched_at": "2026-12-25T22:13:40.840Z",
+    "fetched_at": "2026-12-26T03:27:40.286Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -5767,7 +5768,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T18:33:44.000Z",
-    "fetched_at": "2026-12-25T22:13:40.841Z",
+    "fetched_at": "2026-12-26T03:27:40.288Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -5819,7 +5820,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T18:33:16.000Z",
-    "fetched_at": "2026-12-25T22:13:40.843Z",
+    "fetched_at": "2026-12-26T03:27:40.289Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0016/0264/logo.gif",
@@ -5862,7 +5863,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T18:32:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.844Z",
+    "fetched_at": "2026-12-26T03:27:40.291Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -5908,7 +5909,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T18:31:44.000Z",
-    "fetched_at": "2026-12-25T22:13:40.845Z",
+    "fetched_at": "2026-12-26T03:27:40.292Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -5954,7 +5955,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T18:31:43.000Z",
-    "fetched_at": "2026-12-25T22:13:40.846Z",
+    "fetched_at": "2026-12-26T03:27:40.293Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -6013,7 +6014,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T06:04:53.000Z",
-    "fetched_at": "2026-12-25T22:13:40.847Z",
+    "fetched_at": "2026-12-26T03:27:40.294Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -6073,7 +6074,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T06:01:31.000Z",
-    "fetched_at": "2026-12-25T22:13:40.849Z",
+    "fetched_at": "2026-12-26T03:27:40.296Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -6133,7 +6134,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-06T06:01:28.000Z",
-    "fetched_at": "2026-12-25T22:13:40.850Z",
+    "fetched_at": "2026-12-26T03:27:40.297Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -6178,7 +6179,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T18:31:54.000Z",
-    "fetched_at": "2026-12-25T22:13:40.852Z",
+    "fetched_at": "2026-12-26T03:27:40.299Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -6228,7 +6229,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T16:40:05.000Z",
-    "fetched_at": "2026-12-25T22:13:40.853Z",
+    "fetched_at": "2026-12-26T03:27:40.301Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7448/logo.gif",
@@ -6278,7 +6279,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T15:20:04.000Z",
-    "fetched_at": "2026-12-25T22:13:40.854Z",
+    "fetched_at": "2026-12-26T03:27:40.301Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7424/logo.gif",
@@ -6329,7 +6330,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T06:04:29.000Z",
-    "fetched_at": "2026-12-25T22:13:40.855Z",
+    "fetched_at": "2026-12-26T03:27:40.303Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0015/3158/logo.gif",
@@ -6377,7 +6378,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T06:04:02.000Z",
-    "fetched_at": "2026-12-25T22:13:40.856Z",
+    "fetched_at": "2026-12-26T03:27:40.304Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
@@ -6420,7 +6421,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T06:02:11.000Z",
-    "fetched_at": "2026-12-25T22:13:40.857Z",
+    "fetched_at": "2026-12-26T03:27:40.305Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6706/logo.gif",
@@ -6470,7 +6471,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T06:01:36.000Z",
-    "fetched_at": "2026-12-25T22:13:40.858Z",
+    "fetched_at": "2026-12-26T03:27:40.306Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7571/logo.gif",
@@ -6521,7 +6522,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T06:01:10.000Z",
-    "fetched_at": "2026-12-25T22:13:40.860Z",
+    "fetched_at": "2026-12-26T03:27:40.308Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -6566,7 +6567,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T06:01:10.000Z",
-    "fetched_at": "2026-12-25T22:13:40.861Z",
+    "fetched_at": "2026-12-26T03:27:40.309Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -6614,7 +6615,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-05T06:01:02.000Z",
-    "fetched_at": "2026-12-25T22:13:40.862Z",
+    "fetched_at": "2026-12-26T03:27:40.310Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -6664,7 +6665,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-04T18:20:12.000Z",
-    "fetched_at": "2026-12-25T22:13:40.863Z",
+    "fetched_at": "2026-12-26T03:27:40.312Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7392/logo.gif",
@@ -6716,7 +6717,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-04T11:20:06.000Z",
-    "fetched_at": "2026-12-25T22:13:40.865Z",
+    "fetched_at": "2026-12-26T03:27:40.313Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7371/logo.gif",
@@ -6765,7 +6766,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-04T11:00:06.000Z",
-    "fetched_at": "2026-12-25T22:13:40.865Z",
+    "fetched_at": "2026-12-26T03:27:40.314Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7371/logo.gif",
@@ -6820,7 +6821,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-04T06:04:10.000Z",
-    "fetched_at": "2026-12-25T22:13:40.866Z",
+    "fetched_at": "2026-12-26T03:27:40.315Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6899/logo.gif",
@@ -6863,7 +6864,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-04T06:03:02.000Z",
-    "fetched_at": "2026-12-25T22:13:40.867Z",
+    "fetched_at": "2026-12-26T03:27:40.316Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -6906,7 +6907,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-04T06:02:22.000Z",
-    "fetched_at": "2026-12-25T22:13:40.868Z",
+    "fetched_at": "2026-12-26T03:27:40.317Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -6951,7 +6952,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-03T18:32:50.000Z",
-    "fetched_at": "2026-12-25T22:13:40.869Z",
+    "fetched_at": "2026-12-26T03:27:40.318Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -6996,7 +6997,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-03T18:32:40.000Z",
-    "fetched_at": "2026-12-25T22:13:40.870Z",
+    "fetched_at": "2026-12-26T03:27:40.319Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -7045,7 +7046,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-03T18:31:18.000Z",
-    "fetched_at": "2026-12-25T22:13:40.871Z",
+    "fetched_at": "2026-12-26T03:27:40.320Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -7090,7 +7091,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-03T06:04:56.000Z",
-    "fetched_at": "2026-12-25T22:13:40.872Z",
+    "fetched_at": "2026-12-26T03:27:40.322Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6814/logo.gif",
@@ -7140,7 +7141,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T18:32:55.000Z",
-    "fetched_at": "2026-12-25T22:13:40.874Z",
+    "fetched_at": "2026-12-26T03:27:40.324Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6814/logo.gif",
@@ -7186,7 +7187,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T18:32:38.000Z",
-    "fetched_at": "2026-12-25T22:13:40.875Z",
+    "fetched_at": "2026-12-26T03:27:40.325Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0075/9358/logo.gif",
@@ -7235,7 +7236,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T18:32:15.000Z",
-    "fetched_at": "2026-12-25T22:13:40.876Z",
+    "fetched_at": "2026-12-26T03:27:40.326Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7546/logo.gif",
@@ -7287,7 +7288,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T18:32:15.000Z",
-    "fetched_at": "2026-12-25T22:13:40.877Z",
+    "fetched_at": "2026-12-26T03:27:40.327Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/0501/logo.gif",
@@ -7330,7 +7331,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T18:31:49.000Z",
-    "fetched_at": "2026-12-25T22:13:40.878Z",
+    "fetched_at": "2026-12-26T03:27:40.328Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -7379,7 +7380,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T06:03:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.879Z",
+    "fetched_at": "2026-12-26T03:27:40.329Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
@@ -7428,7 +7429,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T06:03:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.880Z",
+    "fetched_at": "2026-12-26T03:27:40.330Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -7473,7 +7474,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T06:02:51.000Z",
-    "fetched_at": "2026-12-25T22:13:40.881Z",
+    "fetched_at": "2026-12-26T03:27:40.332Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -7526,7 +7527,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-02T06:02:00.000Z",
-    "fetched_at": "2026-12-25T22:13:40.882Z",
+    "fetched_at": "2026-12-26T03:27:40.332Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7552/logo.gif",
@@ -7580,7 +7581,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-01T18:33:55.000Z",
-    "fetched_at": "2026-12-25T22:13:40.883Z",
+    "fetched_at": "2026-12-26T03:27:40.334Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7571/logo.gif",
@@ -7623,7 +7624,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-01T06:03:30.000Z",
-    "fetched_at": "2026-12-25T22:13:40.885Z",
+    "fetched_at": "2026-12-26T03:27:40.335Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -7678,7 +7679,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-12-01T06:01:51.000Z",
-    "fetched_at": "2026-12-25T22:13:40.886Z",
+    "fetched_at": "2026-12-26T03:27:40.337Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6814/logo.gif",
@@ -7723,7 +7724,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T18:33:26.000Z",
-    "fetched_at": "2026-12-25T22:13:40.887Z",
+    "fetched_at": "2026-12-26T03:27:40.338Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7571/logo.gif",
@@ -7780,7 +7781,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T18:32:46.000Z",
-    "fetched_at": "2026-12-25T22:13:40.889Z",
+    "fetched_at": "2026-12-26T03:27:40.340Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -7837,7 +7838,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T18:32:46.000Z",
-    "fetched_at": "2026-12-25T22:13:40.891Z",
+    "fetched_at": "2026-12-26T03:27:40.342Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6823/logo.gif",
@@ -7882,7 +7883,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T18:31:38.000Z",
-    "fetched_at": "2026-12-25T22:13:40.892Z",
+    "fetched_at": "2026-12-26T03:27:40.343Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -7927,7 +7928,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T18:31:33.000Z",
-    "fetched_at": "2026-12-25T22:13:40.893Z",
+    "fetched_at": "2026-12-26T03:27:40.344Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7039/logo.gif",
@@ -7974,7 +7975,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T15:20:33.000Z",
-    "fetched_at": "2026-12-25T22:13:40.894Z",
+    "fetched_at": "2026-12-26T03:27:40.346Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7395/logo.gif",
@@ -8024,7 +8025,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T06:03:24.000Z",
-    "fetched_at": "2026-12-25T22:13:40.895Z",
+    "fetched_at": "2026-12-26T03:27:40.347Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0161/8982/logo.gif",
@@ -8071,7 +8072,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T06:02:34.000Z",
-    "fetched_at": "2026-12-25T22:13:40.896Z",
+    "fetched_at": "2026-12-26T03:27:40.348Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6706/logo.gif",
@@ -8116,7 +8117,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-30T06:02:02.000Z",
-    "fetched_at": "2026-12-25T22:13:40.897Z",
+    "fetched_at": "2026-12-26T03:27:40.349Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7571/logo.gif",
@@ -8159,7 +8160,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-29T20:00:50.000Z",
-    "fetched_at": "2026-12-25T22:13:40.898Z",
+    "fetched_at": "2026-12-26T03:27:40.350Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7466/logo.gif",
@@ -8209,7 +8210,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-29T18:32:54.000Z",
-    "fetched_at": "2026-12-25T22:13:40.900Z",
+    "fetched_at": "2026-12-26T03:27:40.352Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -8252,7 +8253,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-29T18:32:49.000Z",
-    "fetched_at": "2026-12-25T22:13:40.901Z",
+    "fetched_at": "2026-12-26T03:27:40.353Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -8295,7 +8296,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-29T18:32:14.000Z",
-    "fetched_at": "2026-12-25T22:13:40.902Z",
+    "fetched_at": "2026-12-26T03:27:40.355Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -8349,7 +8350,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-29T13:00:58.000Z",
-    "fetched_at": "2026-12-25T22:13:40.903Z",
+    "fetched_at": "2026-12-26T03:27:40.355Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7214/logo.gif",
@@ -8392,7 +8393,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-29T06:03:03.000Z",
-    "fetched_at": "2026-12-25T22:13:40.904Z",
+    "fetched_at": "2026-12-26T03:27:40.357Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -8440,7 +8441,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-29T06:01:15.000Z",
-    "fetched_at": "2026-12-25T22:13:40.905Z",
+    "fetched_at": "2026-12-26T03:27:40.358Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6891/logo.gif",
@@ -8483,7 +8484,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-28T18:32:36.000Z",
-    "fetched_at": "2026-12-25T22:13:40.906Z",
+    "fetched_at": "2026-12-26T03:27:40.359Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -8526,7 +8527,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-28T18:32:03.000Z",
-    "fetched_at": "2026-12-25T22:13:40.907Z",
+    "fetched_at": "2026-12-26T03:27:40.360Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6891/logo.gif",
@@ -8569,7 +8570,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-28T18:31:45.000Z",
-    "fetched_at": "2026-12-25T22:13:40.908Z",
+    "fetched_at": "2026-12-26T03:27:40.361Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -8624,7 +8625,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T18:40:41.000Z",
-    "fetched_at": "2026-12-25T22:13:40.909Z",
+    "fetched_at": "2026-12-26T03:27:40.362Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7143/logo.gif",
@@ -8667,7 +8668,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T18:32:51.000Z",
-    "fetched_at": "2026-12-25T22:13:40.911Z",
+    "fetched_at": "2026-12-26T03:27:40.364Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -8710,7 +8711,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T06:03:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.911Z",
+    "fetched_at": "2026-12-26T03:27:40.365Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -8753,7 +8754,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T06:03:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.912Z",
+    "fetched_at": "2026-12-26T03:27:40.366Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -8796,7 +8797,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T06:03:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.914Z",
+    "fetched_at": "2026-12-26T03:27:40.368Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -8839,7 +8840,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T06:03:26.000Z",
-    "fetched_at": "2026-12-25T22:13:40.915Z",
+    "fetched_at": "2026-12-26T03:27:40.369Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7568/logo.gif",
@@ -8890,7 +8891,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T06:03:25.000Z",
-    "fetched_at": "2026-12-25T22:13:40.917Z",
+    "fetched_at": "2026-12-26T03:27:40.371Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6814/logo.gif",
@@ -8939,7 +8940,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T06:01:49.000Z",
-    "fetched_at": "2026-12-25T22:13:40.918Z",
+    "fetched_at": "2026-12-26T03:27:40.372Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -8988,7 +8989,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-27T06:01:44.000Z",
-    "fetched_at": "2026-12-25T22:13:40.919Z",
+    "fetched_at": "2026-12-26T03:27:40.373Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -9041,7 +9042,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-26T18:33:16.000Z",
-    "fetched_at": "2026-12-25T22:13:40.920Z",
+    "fetched_at": "2026-12-26T03:27:40.374Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7550/logo.gif",
@@ -9092,7 +9093,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-26T18:31:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.920Z",
+    "fetched_at": "2026-12-26T03:27:40.375Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7075/logo.gif",
@@ -9137,7 +9138,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-26T18:31:21.000Z",
-    "fetched_at": "2026-12-25T22:13:40.922Z",
+    "fetched_at": "2026-12-26T03:27:40.376Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/6860/logo.gif",
@@ -9186,7 +9187,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-26T18:31:06.000Z",
-    "fetched_at": "2026-12-25T22:13:40.923Z",
+    "fetched_at": "2026-12-26T03:27:40.377Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7077/logo.gif",
@@ -9237,7 +9238,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-26T06:20:11.000Z",
-    "fetched_at": "2026-12-25T22:13:40.924Z",
+    "fetched_at": "2026-12-26T03:27:40.379Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0171/7558/logo.gif",
@@ -9287,7 +9288,7 @@
       "DevOps and Sysadmin"
     ],
     "posted_at": "2026-11-26T06:01:42.000Z",
-    "fetched_at": "2026-12-25T22:13:40.925Z",
+    "fetched_at": "2026-12-26T03:27:40.380Z",
     "raw": {
       "media:content": {
         "@_url": "https://wwr-pro.s3.amazonaws.com/logos/0018/5675/logo.gif",
